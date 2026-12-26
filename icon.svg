@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#1a8a6c"/><stop offset="1" stop-color="#0a4337"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c3d36"/><stop offset="1" stop-color="#16221d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8dc8a"/><stop offset="0.55" stop-color="#e2ae4a"/><stop offset="1" stop-color="#b9832a"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3cd72"/><stop offset="1" stop-color="#b8822b"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9dfc4"/><stop offset="1" stop-color="#fbf6e8"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="deb" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect x="250" y="216" width="540" height="660" rx="56" fill="#03201a" opacity="0.55" filter="url(#sh)"/>
+  <rect x="262" y="180" width="526" height="662" rx="44" fill="url(#page)"/>
+  <g stroke="#d8cba8" stroke-width="3" opacity="0.9">
+    <path d="M770 214v594"/><path d="M778 222v578"/><path d="M296 826h452"/>
+  </g>
+  <rect x="236" y="164" width="530" height="664" rx="46" fill="url(#cover)"/>
+  <rect x="236" y="164" width="530" height="664" rx="46" fill="url(#sheen)"/>
+  <path d="M282 164h-0v664h0a46 46 0 0 1-46-46V210a46 46 0 0 1 46-46z" fill="#0f1814"/>
+  <rect x="282" y="164" width="6" height="664" fill="#3a4d45"/>
+  <rect x="320" y="200" width="410" height="592" rx="24" fill="none" stroke="#c99a45" stroke-opacity="0.55" stroke-width="5"/>
+  <rect x="636" y="164" width="40" height="664" fill="url(#band)"/>
+  <path d="M384 368h196v48L452 596h134v50H376v-48l128-180H384z" fill="#000" opacity="0.6" filter="url(#deb)" transform="translate(3 7)"/>
+  <path d="M384 368h196v48L452 596h134v50H376v-48l128-180H384z" fill="url(#gold)"/>
+  <path d="M548 828h44v104l-22-20-22 20z" fill="#b8322a"/>
+  <path d="M548 828h44v10h-44z" fill="#7d1f19" opacity="0.6"/>
+</svg>
